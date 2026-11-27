@@ -418,3 +418,132 @@ body {
     background: #f4c95d;
     color: #fff;
 }
+
+/* Banner responsive */
+@media (max-width: 1200px) {
+    .banner { padding: 0 60px; }
+    .banner h2 { font-size: 28px; }
+}
+
+@media (max-width: 992px) {
+    .banner { height: 35vh; }
+    .banner h2 { font-size: 26px; }
+}
+
+@media (max-width: 768px) {
+    .banner { height: 30vh; padding: 0 20px; }
+    .banner h4 { font-size: 14px; }
+    .banner h2 { font-size: 22px; }
+    .banner button { padding: 12px 20px; }
+}
+
+@media (max-width: 576px) {
+    .banner { height: 25vh; }
+    .banner h4 { font-size: 12px; }
+    .banner h2 { font-size: 18px; }
+    .banner button { padding: 10px 15px; font-size: 12px; }
+}
+
+/* ======= SECCIÓN DE RESEÑAS ======== */
+
+.section-resenias {
+    text-align: center;
+    background-color: #f8faf9;
+}
+
+.section-resenias h2 {
+    font-size: 38px;
+    color: #222;
+}
+
+.section-resenias > p {
+    color: #000000;
+    margin-bottom: 32px;
+}
+
+/* Grid de 3 columnas para las cards */
+.resenias-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding-top: 20px;
+}
+
+/* Card individual de reseña */
+.resenia-card {
+    background-color: #fff;
+    border: 1px solid #cce7d0;
+    border-radius: 20px;
+    padding: 30px 25px;
+    box-shadow: 20px 20px 30px rgba(0, 0, 0, 0.02);
+    transition: 0.3s ease;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.resenia-card:hover {
+    box-shadow: 20px 20px 30px rgba(0, 0, 0, 0.1);
+    transform: translateY(-4px);
+}
+
+/* Estrellas de calificación */
+.resenia-estrellas i {
+    color: #f5a623;
+    font-size: 14px;
+}
+
+.resenia-card > p {
+    font-size: 18px;
+    color: #204863;
+    line-height: 1.7;
+    margin: 0;
+    flex-grow: 1;
+}
+
+/* Datos del autor de la reseña */
+.resenia-autor {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-top: 1px solid #e8f5e9;
+    padding-top: 15px;
+    margin-top: auto;
+}
+
+.resenia-autor img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #204863;
+}
+
+.resenia-autor h5 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0;
+}
+
+.resenia-autor span {
+    font-size: 12px;
+    color: #196da5;
+}
+
+/* Responsive Reseñas */
+@media (max-width: 992px) {
+    .resenias-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .section-resenias { padding: 20px 15px; }
+    .section-resenias h2 { font-size: 26px; }
+    .resenias-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
