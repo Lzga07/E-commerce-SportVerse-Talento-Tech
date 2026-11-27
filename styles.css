@@ -279,7 +279,7 @@ body {
     }
 }
 
-/* Sección Productos */
+/* ====== Sección Productos ====== */
 
 .section-productos {
     text-align: center;
@@ -360,7 +360,7 @@ body {
     border-radius: 8px;
     background-color: #4a90d0;
     color: #fff;
-    font-size: 13px;
+    font-size: 16px;
     font-weight: 600;
     text-decoration: none;
     letter-spacing: 0.5px;
@@ -388,12 +388,12 @@ body {
 
 .banner h4 {
     color: #fff;
-    font-size: 16px;
+    font-size: 28px;
 }
 
 .banner h2 {
     color: #fff;
-    font-size: 30px;
+    font-size: 38px;
     padding: 10px 0;
 }
 
@@ -402,7 +402,7 @@ body {
 }
 
 .banner button {
-    font-size: 14px;
+    font-size: 20px;
     font-weight: 600;
     padding: 15px 30px;
     color: #000;
@@ -546,4 +546,63 @@ body {
         grid-template-columns: 1fr;
         gap: 20px;
     }
+}
+
+/* ======= SECCIÓN FOOTER ======== */
+
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+footer .col {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+footer h4 {
+    font-size: 20px;
+    padding-bottom: 20px;
+}
+
+footer p {
+    font-size: 16px;
+    margin: 0 0 8px 0;
+}
+
+footer a {
+    font-size: 16px;
+    text-decoration: none;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+footer .follow {
+    margin-top: 20px;
+}
+
+footer .follow i {
+    color: #196da5;
+    padding-right: 4px;
+    cursor: pointer;
+}
+
+/* Imágenes de tiendas de apps */
+footer .install .row img {
+    margin: 10px 0 15px 0;
+    border: 1px solid #204863;
+    border-radius: 6px;
+}
+
+footer .follow i:hover,
+footer a:hover {
+    color: #196da5;
+}
+
+footer .copyright {
+    width: 100%;
+    text-align: center;
 }
