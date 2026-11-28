@@ -3,7 +3,7 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 function cargarProductosCarrito() {
-    const carrito = JSON.parse(localStorage.getItem('carritoDeCompras')) || [];
+    const carrito = JSON.parse(localStorage.getItem('sportverseCarrito')) || [];
     const tabla = document.querySelector('#tabla_carrito');
     tabla.innerHTML = '';
 
@@ -67,10 +67,10 @@ function adjuntarEventosFila() {
     // Eliminar producto
     document.querySelectorAll('.remove-btn').forEach(boton => {
         boton.addEventListener('click', () => {
-            let carrito = JSON.parse(localStorage.getItem('carritoDeCompras')) || [];
+            let carrito = JSON.parse(localStorage.getItem('sportverseCarrito')) || [];
             const id = boton.dataset.id;
             carrito = carrito.filter(item => String(item.id) !== String(id));
-            localStorage.setItem('carritoDeCompras', JSON.stringify(carrito));
+            localStorage.setItem('sportverseCarrito', JSON.stringify(carrito));
             cargarProductosCarrito();
         });
     });
@@ -78,7 +78,7 @@ function adjuntarEventosFila() {
     // Cambiar cantidad
     document.querySelectorAll('.cantidad-producto').forEach(input => {
         input.addEventListener('change', () => {
-            const carrito = JSON.parse(localStorage.getItem('carritoDeCompras')) || [];
+            const carrito = JSON.parse(localStorage.getItem('sportverseCarrito')) || [];
             const id = input.dataset.id;
             const nuevaCantidad = parseInt(input.value);
 
@@ -90,7 +90,7 @@ function adjuntarEventosFila() {
             const producto = carrito.find(item => String(item.id) === String(id));
             if (producto) {
                 producto.cantidad = nuevaCantidad;
-                localStorage.setItem('carritoDeCompras', JSON.stringify(carrito));
+                localStorage.setItem('sportverseCarrito', JSON.stringify(carrito));
                 recalcularTotales();
             }
         });
@@ -98,7 +98,7 @@ function adjuntarEventosFila() {
 }
 
 function recalcularTotales() {
-    const carrito = JSON.parse(localStorage.getItem('carritoDeCompras')) || [];
+    const carrito = JSON.parse(localStorage.getItem('sportverseCarrito')) || [];
     let subtotal = 0;
 
     document.querySelectorAll('#tabla_carrito tr').forEach(fila => {

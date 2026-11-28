@@ -16,7 +16,7 @@ document.addEventListener('DOMContentLoaded', () =>{
 } )
 
 function agregarAlCarrito(producto) {
-    let carrito = JSON.parse(localStorage.getItem('carritoDeCompras')) || [];
+    let carrito = JSON.parse(localStorage.getItem('sportverseCarrito')) || [];
 
     const indiceExistente = carrito.findIndex(item => item.id === producto.id);
 
@@ -32,6 +32,6 @@ function agregarAlCarrito(producto) {
         });
     }
 
-    localStorage.setItem('carritoDeCompras', JSON.stringify(carrito));
+    localStorage.setItem('sportverseCarrito', JSON.stringify(carrito));
     mostrarToast(`${producto.nombre} agregado al carrito!`);
 }
