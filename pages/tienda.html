@@ -34,11 +34,30 @@
             </div>
     </header>
 
-    <!-- ==================== BANNER TIENDA ==================== -->
+    <main>
+
+        <!-- ==================== BANNER TIENDA ==================== -->
         <section class="page-header">
             <h2>Compra Desde Casa</h2>
-            <p>¡Y obtené descuentos únicos!</p>
+            <p>¡Y obtené descuentos increíbles!</p>
         </section>
+
+        <!-- ==================== PRODUCTOS DINÁMICOS ==================== -->
+        <section class="section-productos section-p1">
+            <div class="productos-container"></div>
+        </section>
+
+        <!-- MODAL -->
+        <div id="overlayModal" class="modal-overlay">
+            <div class="modal-custom">
+                <button id="btnCerrarModal" class="modal-cerrar">✕</button>
+                <img id="modalImagen" src="" alt="">
+                <h5 id="modalTitulo"></h5>
+                <p id="modalDescripcion"></p>
+                <h4 id="modalPrecio"></h4>
+            </div>
+        </div>
+    </main>
 
     <!-- ============== FOOTER ============== -->
 
@@ -80,5 +99,7 @@
         </div>
     </footer>    
 
+    <script src="../script/tienda.js"></script>
+    <script src="../script/script.js"></script>
 </body>
 </html>
